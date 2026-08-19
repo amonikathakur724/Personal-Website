@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ .Title }} | Amonika Thakur</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; margin: 0; padding: 0; background-color: #f4f7f6; }
+        header { background: #1e293b; color: #fff; padding: 2rem 1rem; text-align: center; }
+        header h1 { margin: 0; font-size: 2.2rem; }
+        header p { margin: 0.5rem 0 0; color: #cbd5e1; }
+        nav { background: #0f172a; text-align: center; padding: 0.8rem; }
+        nav a { color: #f8fafc; text-decoration: none; margin: 0 15px; font-weight: 600; }
+        nav a:hover { color: #38bdf8; }
+        .container { max-width: 900px; margin: 2rem auto; background: #fff; padding: 2rem; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        .card { border-left: 4px solid #38bdf8; background: #f8fafc; padding: 1rem; margin-bottom: 1rem; border-radius: 0 4px 4px 0; }
+        footer { text-align: center; padding: 1.5rem; background: #1e293b; color: #94a3b8; font-size: 0.9rem; margin-top: 2rem; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Amonika Thakur</h1>
+        <p>M.Sc. in CSE | Cloud Computing & ML Professional</p>
+    </header>
+    <nav>
+        <a href="/">Home</a>
+        <a href="/projects/">Cloud Projects</a>
+        <a href="/research/">Research</a>
+    </nav>
+    <div class="container">
+        {{ block "main" . }}{{ end }}
+    </div>
+    <footer>
+        <p>&copy; 2026 Amonika Thakur. Built with Hugo for Cloud Computing Course.</p>
+    </footer>
+</body>
+</html>

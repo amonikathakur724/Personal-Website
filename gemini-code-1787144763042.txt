@@ -1,0 +1,11 @@
+my-portfolio/
+├── config.toml
+├── content/
+│   ├── _index.md
+│   ├── projects.md
+│   └── research.md
+└── layouts/
+    ├── index.html
+    └── _default/
+        ├── baseof.html
+        └── single.html

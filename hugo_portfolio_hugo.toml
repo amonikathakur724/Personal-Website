@@ -1,0 +1,32 @@
+baseURL = 'https://github.com/amonikathakur724'
+languageCode = 'en-us'
+title = 'Amonika Thakur | Cloud Portfolio'
+theme = 'PaperMod'
+
+[params]
+  env = 'production'
+  title = 'Amonika Thakur'
+  description = 'Personal Portfolio & Research Profile'
+  author = 'Amonika Thakur'
+  
+  [params.profileMode]
+    enabled = true
+    title = 'Amonika Thakur'
+    subtitle = 'M.Sc. in CSE Student & Researcher | Cloud Computing, AI & Security'
+    imageUrl = 'https://github.com/amonikathakur724'
+    imageWidth = 140
+    imageHeight = 140
+
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/amonikathakur724"
+
+  [[params.socialIcons]]
+    name = "linkedin"
+    url = "https://github.com/amonikathakur724"
+
+[menu]
+  [[menu.main]]
+    name = "About & Research"
+    url = "/about/"
+    weight = 10
